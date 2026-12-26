@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Gears.Cli</RootNamespace>
+    <AssemblyName>gears</AssemblyName>
+    <Description>The gears CLI: clone a Gears project, pull the Studio's changes, check and push code changes back.</Description>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>gears</ToolCommandName>
+    <PackageId>Gears.Cli</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CliWrap" />
+    <PackageReference Include="Ternary.Cmd" />
+  </ItemGroup>
+
+  <!--<ItemGroup>
+    <ProjectReference Include="..\..\..\Ternary.Command\src\Ternary.Cmd\Ternary.Cmd.csproj" />
+  </ItemGroup>-->
+
+</Project>
