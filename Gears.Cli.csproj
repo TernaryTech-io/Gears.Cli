@@ -15,6 +15,10 @@
     <PackageReference Include="Ternary.Cmd" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Include="README.md;LICENSE" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
   <!--<ItemGroup>
     <ProjectReference Include="..\..\..\Ternary.Command\src\Ternary.Cmd\Ternary.Cmd.csproj" />
   </ItemGroup>-->
